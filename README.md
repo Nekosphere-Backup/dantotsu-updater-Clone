@@ -1,3 +1,8 @@
+> **Mirror backup of [Nekomo-App/dantotsu-updater](https://github.com/Nekomo-App/dantotsu-updater)** — mirrored copy for archival; development happens on the original repo.
+> **Fork of [itsmechinmoy/dantotsu-updater](https://github.com/itsmechinmoy/dantotsu-updater)** — this backup mirrors a fork; development happens on the upstream repo.
+
+---
+
 # Hourly Preview Release of Dantotsu
 
 > [!NOTE]
